@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Live Character Counter</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="main-container">
+      <h3>Day 1 - DOM Basics</h3>
+      <p>Type below - Stats update in real time as you write.</p>
+
+      <h1>Live Character Counter</h1>
+      <textarea
+        name=""
+        id="input-character"
+        placeholder="Start typing..."
+      ></textarea>
+
+      <div class="counter-container">
+        <div class="character-counter">
+          <h1 id="character-counter">0</h1>
+          <p>CHARACTERS</p>
+        </div>
+        <div class="word-counter">
+          <h1 id="word-counter">0</h1>
+          <p>Words</p>
+        </div>
+        <div class="lines">
+          <h1 id="lines-counter">0</h1>
+          <p>Lines</p>
+        </div>
+      </div>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
